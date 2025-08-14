@@ -1,0 +1,330 @@
+/* App.css */
+
+/* Reset margins and padding */
+body, html {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #4d3382;
+  color: #333;
+  height: 100%;
+  background-image: src("src/background-image.jpg");
+}
+
+/* Full-page video background */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Keeps the video in the background */
+}
+
+#background-video {
+  object-fit: cover; /* Ensures the video covers the screen without stretching */
+  width: 100%;
+  height: 100%;
+}
+
+/* Main container, holds all the content */
+.container {
+  position: relative;
+  z-index: 1; /* Ensures content stays above the video */
+  color: rgb(0, 0, 0); /* Makes the content white for contrast against the video */
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Header styling */
+.header {
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+
+.header nav a {
+  margin-left: 15px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.header nav a:hover {
+  color: white;
+}
+
+/* Search Section */
+.search-section {
+  margin: 30px 0;
+  display: flex;
+  gap: 10px;
+  border-radius: 15px;
+}
+
+.search-section input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+.search-section button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #1e1e2f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.search-section button:hover {
+  background-color: #333356;
+}
+
+/* FactCard styling */
+.fact-card {
+  background: white;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.verdict.true {
+  color: green;
+  font-weight: bold;
+}
+
+.verdict.false {
+  color: red;
+  font-weight: bold;
+}
+
+section {
+  background: #fff;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+#how {
+  background: #fff;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 30px;
+}
+
+#how:hover {
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 50px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#about {
+  border-radius: 30px;
+}
+
+#about:hover {
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 50px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#cautions {
+  border-radius: 30px;
+}
+
+#cautions:hover {
+  cursor: pointer;
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 50px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: royalblue;
+  color: white;
+  position: relative;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.footer-column {
+  flex: 1;
+  margin: 0 10px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 5px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #fffefe;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: black;
+}
+
+.why-truthabra {
+  padding: 2rem;
+  color: #ffffff;
+  max-width: 1200px;
+  margin: auto;
+  background-color: transparent;
+}
+
+.box-easy {
+  color: black;
+  box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid;
+}
+
+.box-easy:hover {
+  cursor: pointer;
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 30px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.box-fast {
+  color: black;
+  box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid;
+}
+
+.box-fast:hover {
+  cursor: pointer;
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 30px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.box-reliable {
+  color: black;
+  box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid;
+}
+
+.box-reliable:hover {
+  cursor: pointer;
+  background: rgb(223, 222, 237);
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 30px;
+  box-shadow: 50px 80px 50px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.description {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Layout for the boxes */
+.box {
+  border: 1px solid;
+  padding: 1.5rem;
+  border-radius: 10px;
+  /*box-shadow: 10 20px 20px rgba(0, 0, 0, 0.05);*/
+  margin-bottom: 1rem;
+}
+
+/* Responsive grid using media queries */
+@media (min-width: 768px) {
+  .why-truthabra {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .description {
+    grid-column: 1 / -1;
+  }
+
+  .box {
+    margin-bottom: 0;
+  }
+}
